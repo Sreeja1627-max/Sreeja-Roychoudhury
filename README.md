@@ -38,6 +38,12 @@ I am a final year undergraduate student pursuing a B.Tech in Computer Science & 
 - Designed scheduling strategies using game-theoretic approaches.
 - Implemented performance optimization techniques.
 
+**AI Smart Home Simulator**
+- Developed an interactive smart home simulation using Python and Gradio.
+- Implemented real-time control of lighting, wall colors, security modes, and door locking.
+- Integrated gesture-based interactions and AI-driven environment suggestions.
+- Built a visual dashboard and activity log for system monitoring.
+
 ---
 
 ## Certifications
